@@ -381,20 +381,20 @@
       "id": 30149,
       "name": "Putts N Pints",
       "url": "https://pinballmap.com/map/?by_location_id=30149",
-      "date_last_updated": "2026-11-17",
+      "date_last_updated": "2026-12-01",
       "machines": [
+        {
+          "name": "Fallout (Premium)",
+          "manufacturer": "Stern",
+          "year": 2026,
+          "opdb_id": "GELVv-Mx0dl-A9jbv",
+          "scores": []
+        },
         {
           "name": "Game of Thrones (Pro)",
           "manufacturer": "Stern",
           "year": 2015,
           "opdb_id": "G41d5-MKNwX",
-          "scores": []
-        },
-        {
-          "name": "Iron Maiden: Legacy of the Beast (Premium)",
-          "manufacturer": "Stern",
-          "year": 2018,
-          "opdb_id": "G4dOQ-MkPxr",
           "scores": []
         },
         {
@@ -914,5 +914,5 @@
       ]
     }
   ],
-  "synced_at": "2026-11-30T08:24:58.784Z"
+  "synced_at": "2026-12-02T10:55:16.079Z"
 }
