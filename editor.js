@@ -70,7 +70,7 @@
   body.ed-on { padding-bottom: 90px; }
   #ed-dlg { position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.65); display: grid; place-items: center; padding: 16px; }
   #ed-dlg .pane { max-width: 620px; width: 100%; max-height: 85vh; overflow: auto; background: #15161a; border: 1px solid var(--line-2); padding: 20px; color: var(--fg-hi); font: 15px/1.55 "IBM Plex Sans", system-ui, sans-serif; }
-  #ed-dlg h3 { font-family: "Instrument Serif", serif; font-weight: 400; font-size: 28px; margin: 0 0 10px; }
+  #ed-dlg h3 { font-family: "Ribes", "Helvetica Neue", Arial, sans-serif; font-weight: 400; font-size: 28px; margin: 0 0 10px; }
   #ed-dlg ol, #ed-dlg ul { padding-left: 20px; } #ed-dlg li { margin: 4px 0; }
   #ed-dlg input { width: 100%; background: #121316; color: var(--fg-hi); border: 1px solid var(--line-2); padding: 9px; font: 14px monospace; }
   #ed-dlg .chg { border-top: 1px solid var(--line); padding: 10px 0; } #ed-dlg .chg b { color: var(--lime); font-weight: 600; }
