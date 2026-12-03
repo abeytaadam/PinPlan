@@ -5,26 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Garbo’s Guide to ABQ Pinball</title>
 <meta name="description" content="Garbo’s Guide to ABQ Pinball: strategy, community tips and tournament notes for the machines at Albuquerque venues.">
-<link rel="icon" href="icons/favicon-32.png?v=7" sizes="32x32" type="image/png">
-<link rel="icon" href="icons/favicon-64.png?v=7" sizes="64x64" type="image/png">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=6">
-<link rel="manifest" href="icons/site.webmanifest?v=6">
+<link rel="icon" href="icons/favicon-32.png?v=8" sizes="32x32" type="image/png">
+<link rel="icon" href="icons/favicon-64.png?v=8" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=7">
+<link rel="manifest" href="icons/site.webmanifest?v=7">
 <meta name="theme-color" content="#1b1c20">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Garbo’s Guide to ABQ Pinball">
 <meta property="og:title" content="Garbo’s Guide to ABQ Pinball">
 <meta property="og:description" content="Strategy, community tips and tournament notes for every pinball machine at Albuquerque venues.">
 <meta property="og:url" content="https://www.garbosguide.lol/">
-<meta property="og:image" content="https://www.garbosguide.lol/art/og-image.png">
+<meta property="og:image" content="https://www.garbosguide.lol/art/og-image.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Garbo’s Guide logo: an eye over the letters GG, above two pinball flippers and a ball">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-mobile-web-app-title" content="Garbo’s Guide">
+<link rel="preload" href="fonts/Ribes-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boldonse&family=Instrument+Serif:ital@0;1&family=Big+Shoulders+Display:wght@700..900&family=Michroma&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boldonse&family=Big+Shoulders+Display:wght@700..900&family=Michroma&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
+/* Ribes by Collletttivo, SIL Open Font License (fonts/Ribes-OFL.txt) */
+@font-face { font-family: "Ribes"; src: url("fonts/Ribes-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 /* Layout: dark "arcade terminal" — a DMD dot-matrix hero, then a crosshair-ticked grid of machine cards; each card opens a hash-routed detail page that leads with the tournament plan. */
 :root {
   color-scheme: dark;
@@ -46,7 +49,7 @@
   --cat-secret: #e57fb0;
   --cat-general: #9aa3bf;
   --cat-wizard: #a993f0;
-  --f-display: "Instrument Serif", "Iowan Old Style", "Times New Roman", serif;
+  --f-display: "Ribes", "Helvetica Neue", Arial, sans-serif;
   --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
   --f-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --max: 1120px;
@@ -91,7 +94,7 @@ a { color: inherit; }
 .nav-ic i { display: block; height: 2px; background: var(--lime); }
 .nav-menu { position: absolute; right: max(16px, env(safe-area-inset-right, 0px)); top: calc(100% - 4px); min-width: 320px; background: var(--bg); border: 1px solid var(--line-2); box-shadow: 0 10px 30px rgba(0,0,0,.5); padding: 8px 0; z-index: 6; }
 .nav-menu[hidden] { display: none; }
-.nav-menu a { display: block; position: relative; padding: 12px 18px 12px 58px; color: var(--fg-hi); text-decoration: none; font-family: "Instrument Serif", "Iowan Old Style", "Times New Roman", serif; font-weight: 400; font-size: 28px; line-height: 1.05; letter-spacing: 0; text-transform: none; }
+.nav-menu a { display: block; position: relative; padding: 12px 18px 12px 58px; color: var(--fg-hi); text-decoration: none; font-family: "Ribes", "Helvetica Neue", Arial, sans-serif; font-weight: 400; font-size: 28px; line-height: 1.05; letter-spacing: 0; text-transform: none; }
 .nav-menu a::before { content: attr(data-n); position: absolute; left: 18px; top: 18px; font-family: var(--f-mono, ui-monospace, monospace); font-size: 11px; letter-spacing: .1em; color: var(--fg-dim); }
 .nav-menu a small { display: block; margin-top: 5px; font-family: var(--f-mono, ui-monospace, monospace); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--fg-dim); }
 .nav-menu a:hover, .nav-menu a:focus-visible { background: color-mix(in srgb, var(--lime) 8%, transparent); color: var(--lime); outline: none; }
@@ -159,7 +162,7 @@ h1 {
   font-size: clamp(44px, 7vw, 80px); line-height: 0.95; letter-spacing: -0.02em;
   margin: 14px 0 16px; text-wrap: balance;
 }
-h1 em { font-style: italic; color: var(--fg); }
+h1 em { font-style: normal; color: var(--fg); }
 .lede { max-width: 52ch; color: var(--fg); margin: 0 0 20px; }
 .tally { display: flex; flex-wrap: wrap; gap: 6px 14px; }
 .tally span b { color: var(--fg-hi); font-weight: 500; }
@@ -426,8 +429,8 @@ body::after { content: ""; position: fixed; inset: 8px; border: 1px solid rgba(2
 .fx-wrap { position: relative; z-index: 0; isolation: isolate; }
 
 /* hero: one sentence, with "with a plan." in the poster lettering */
-h1 { font-family: "Instrument Serif", "Iowan Old Style", "Times New Roman", serif; font-weight: 400; text-transform: none; color: var(--cream); font-size: clamp(44px, 7vw, 82px); line-height: 0.98; letter-spacing: -0.02em; margin: 16px 0 20px; text-wrap: balance; }
-h1 .fx { font-family: inherit; font-style: italic; text-transform: none; letter-spacing: inherit; white-space: nowrap; }
+h1 { font-family: "Ribes", "Helvetica Neue", Arial, sans-serif; font-weight: 400; text-transform: none; color: var(--cream); font-size: clamp(44px, 7vw, 82px); line-height: 0.98; letter-spacing: -0.02em; margin: 16px 0 20px; text-wrap: balance; }
+h1 .fx { font-family: inherit; font-style: normal; text-transform: none; letter-spacing: inherit; white-space: nowrap; }
 h1 .fx > .fx-t { color: var(--lime); -webkit-text-stroke: 0; }
 .eyebrow { color: var(--fg-dim); }
 .venue-title { font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.28em; color: var(--cream); border-left-color: var(--line-2); }
@@ -490,7 +493,7 @@ h1 .fx > .fx-t { color: var(--lime); -webkit-text-stroke: 0; }
 .venue-hero .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: 32px; }
 h1.venue-h1 { font-size: clamp(46px, 7vw, 84px); line-height: 0.95; margin: 10px 0 10px; }
 .venue-lede { margin: 0; color: var(--fg-dim); }
-.venue-lede em { font-family: "Instrument Serif", serif; font-size: 1.2em; color: var(--lime); }
+.venue-lede em { font-family: "Ribes", "Helvetica Neue", Arial, sans-serif; font-style: normal; font-size: 1.2em; color: var(--lime); }
 #home .venue { margin: 30px 0 0; }
 @media (max-width: 860px) { .venue-hero .hero-grid { grid-template-columns: minmax(0, 1fr); } .venue-hero .dmd-frame { display: none; } .venue-hero { padding-block: 18px 6px; } }
 /* the DMD in a cream rim with a lime outer ring */
@@ -511,7 +514,7 @@ h1.venue-h1 { font-size: clamp(46px, 7vw, 84px); line-height: 0.95; margin: 10px
 .land-head .resume { margin-top: 0; padding: 8px 12px; }
 
 /* cards and panels: dark with thin cream lines, lime when active */
-.card h3, .pager .nm, .d-head h2 { font-family: "Instrument Serif", "Iowan Old Style", "Times New Roman", serif; font-weight: 400; text-transform: none; letter-spacing: -0.01em; }
+.card h3, .pager .nm, .d-head h2 { font-family: "Ribes", "Helvetica Neue", Arial, sans-serif; font-weight: 400; text-transform: none; letter-spacing: -0.01em; }
 .card h3 { font-size: 28px; line-height: 1.02; }
 .venue-card h3 { font-size: 26px; }
 .venue-card h3 { margin-top: 0; }
@@ -524,7 +527,7 @@ h1.venue-h1 { font-size: clamp(46px, 7vw, 84px); line-height: 0.95; margin: 10px
 #grid .card-top { flex-direction: row-reverse; align-items: center; }
 .card:hover::before, .card:hover::after { border-color: var(--line-2); }
 .d-head { border-color: var(--line-2); }
-.d-head h2 { font-family: "Instrument Serif", "Iowan Old Style", "Times New Roman", serif; font-weight: 400; text-transform: none; color: var(--cream); font-size: clamp(38px, 5.8vw, 60px); line-height: 0.98; margin: 0 0 8px; }
+.d-head h2 { font-family: "Ribes", "Helvetica Neue", Arial, sans-serif; font-weight: 400; text-transform: none; color: var(--cream); font-size: clamp(38px, 5.8vw, 60px); line-height: 0.98; margin: 0 0 8px; }
 .d-head .code { fill: var(--cream); }
 /* plan page header: name on the left, dot code on the right */
 .d-head-body { grid-template-columns: minmax(0, 1fr) auto; }
@@ -551,9 +554,9 @@ ol.plan li::before { color: var(--fg-dim); }
 .chip[aria-pressed="true"] { background: var(--lime); border-color: var(--lime); color: #15160f; }
 .rep-send { background: var(--lime); color: #15160f; }
 .search::before { color: var(--lime); }
-.brand-dot { flex: none; width: 21px; height: 30px; background: var(--lime);
+.brand-dot { flex: none; width: 27px; height: 30px; background: var(--lime);
   filter: drop-shadow(0 0 5px rgba(201, 220, 139, 0.55));
-  -webkit-mask: url(art/logo-full-mask.png) center / contain no-repeat; mask: url(art/logo-full-mask.png) center / contain no-repeat; }
+  -webkit-mask: url(art/logo-full-mask.png?v=2) center / contain no-repeat; mask: url(art/logo-full-mask.png?v=2) center / contain no-repeat; }
 .gl-page h2 { font-family: "Boldonse", var(--f-display); font-weight: 400; text-transform: uppercase; font-size: clamp(22px, 3vw, 34px); line-height: 1.5; letter-spacing: .02em; }
 /* panels sit on solid night so the stars stay in the sky */
 .card, .venue > div, details.basics, .sec, .d-head, .pager, .search input, .venue-pick select, .banner { background-color: var(--bg); }
