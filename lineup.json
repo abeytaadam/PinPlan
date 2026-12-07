@@ -366,7 +366,7 @@
       "id": 29052,
       "name": "Poki Poki",
       "url": "https://pinballmap.com/map/?by_location_id=29052",
-      "date_last_updated": "2026-05-06",
+      "date_last_updated": "2026-12-06",
       "machines": [
         {
           "name": "Star Wars Trilogy",
@@ -914,5 +914,5 @@
       ]
     }
   ],
-  "synced_at": "2026-12-02T10:55:16.079Z"
+  "synced_at": "2026-12-07T08:14:33.972Z"
 }
