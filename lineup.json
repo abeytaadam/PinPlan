@@ -214,7 +214,7 @@
       "id": 27108,
       "name": "La Cumbre Brewing Co",
       "url": "https://pinballmap.com/map/?by_location_id=27108",
-      "date_last_updated": "2026-10-27",
+      "date_last_updated": "2026-12-09",
       "machines": [
         {
           "name": "Fallout (Premium)",
@@ -250,7 +250,7 @@
       "id": 27112,
       "name": "La Cumbre Brewing Co. Westside",
       "url": "https://pinballmap.com/map/?by_location_id=27112",
-      "date_last_updated": "2026-11-11",
+      "date_last_updated": "2026-12-09",
       "machines": [
         {
           "name": "Jurassic Park (Premium)",
@@ -914,5 +914,5 @@
       ]
     }
   ],
-  "synced_at": "2026-12-07T08:14:33.972Z"
+  "synced_at": "2026-12-10T03:03:00.289Z"
 }
