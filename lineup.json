@@ -214,7 +214,7 @@
       "id": 27108,
       "name": "La Cumbre Brewing Co",
       "url": "https://pinballmap.com/map/?by_location_id=27108",
-      "date_last_updated": "2026-12-09",
+      "date_last_updated": "2026-12-11",
       "machines": [
         {
           "name": "Fallout (Premium)",
@@ -914,5 +914,5 @@
       ]
     }
   ],
-  "synced_at": "2026-12-10T03:03:00.289Z"
+  "synced_at": "2026-12-12T05:53:19.733Z"
 }
