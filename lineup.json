@@ -366,16 +366,8 @@
       "id": 29052,
       "name": "Poki Poki",
       "url": "https://pinballmap.com/map/?by_location_id=29052",
-      "date_last_updated": "2026-12-06",
-      "machines": [
-        {
-          "name": "Star Wars Trilogy",
-          "manufacturer": "Sega",
-          "year": 1997,
-          "opdb_id": "GrybN-MLl5X",
-          "scores": []
-        }
-      ]
+      "date_last_updated": "2026-12-14",
+      "machines": []
     },
     {
       "id": 30149,
@@ -914,5 +906,5 @@
       ]
     }
   ],
-  "synced_at": "2026-12-12T05:53:19.733Z"
+  "synced_at": "2026-12-15T10:05:49.593Z"
 }
