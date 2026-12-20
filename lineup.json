@@ -32,49 +32,6 @@
       ]
     },
     {
-      "id": 27728,
-      "name": "Brew Lab 101 Beer & Cider Co.",
-      "url": "https://pinballmap.com/map/?by_location_id=27728",
-      "date_last_updated": "2026-11-29",
-      "machines": [
-        {
-          "name": "JAWS (Pro)",
-          "manufacturer": "Stern",
-          "year": 2024,
-          "opdb_id": "GLWll-MXr4N",
-          "scores": []
-        },
-        {
-          "name": "King Kong: Myth of Terror Island (Pro)",
-          "manufacturer": "Stern",
-          "year": 2025,
-          "opdb_id": "GEL0V-MBRyb",
-          "scores": []
-        },
-        {
-          "name": "Pokémon (Pro)",
-          "manufacturer": "Stern",
-          "year": 2026,
-          "opdb_id": "GV8wB-Mq12N",
-          "scores": []
-        },
-        {
-          "name": "Star Wars: Fall of the Empire (Pro)",
-          "manufacturer": "Stern",
-          "year": 2025,
-          "opdb_id": "Gxv81-M610r",
-          "scores": []
-        },
-        {
-          "name": "Stranger Things (Pro)",
-          "manufacturer": "Stern",
-          "year": 2019,
-          "opdb_id": "Gzy89-MNEeO",
-          "scores": []
-        }
-      ]
-    },
-    {
       "id": 27749,
       "name": "Brew Lab 101 Beer & Cider Co.",
       "url": "https://pinballmap.com/map/?by_location_id=27749",
@@ -99,6 +56,49 @@
           "manufacturer": "Stern",
           "year": 2019,
           "opdb_id": "GK17D-MdEqz",
+          "scores": []
+        },
+        {
+          "name": "Star Wars: Fall of the Empire (Pro)",
+          "manufacturer": "Stern",
+          "year": 2025,
+          "opdb_id": "Gxv81-M610r",
+          "scores": []
+        },
+        {
+          "name": "Stranger Things (Pro)",
+          "manufacturer": "Stern",
+          "year": 2019,
+          "opdb_id": "Gzy89-MNEeO",
+          "scores": []
+        }
+      ]
+    },
+    {
+      "id": 27728,
+      "name": "Brew Lab 101 Beer & Cider Co.",
+      "url": "https://pinballmap.com/map/?by_location_id=27728",
+      "date_last_updated": "2026-11-29",
+      "machines": [
+        {
+          "name": "JAWS (Pro)",
+          "manufacturer": "Stern",
+          "year": 2024,
+          "opdb_id": "GLWll-MXr4N",
+          "scores": []
+        },
+        {
+          "name": "King Kong: Myth of Terror Island (Pro)",
+          "manufacturer": "Stern",
+          "year": 2025,
+          "opdb_id": "GEL0V-MBRyb",
+          "scores": []
+        },
+        {
+          "name": "Pokémon (Pro)",
+          "manufacturer": "Stern",
+          "year": 2026,
+          "opdb_id": "GV8wB-Mq12N",
           "scores": []
         },
         {
@@ -906,5 +906,5 @@
       ]
     }
   ],
-  "synced_at": "2026-12-15T10:05:49.593Z"
+  "synced_at": "2026-12-20T05:02:05.160Z"
 }
