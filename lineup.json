@@ -595,7 +595,7 @@
       "id": 6422,
       "name": "Sister",
       "url": "https://pinballmap.com/map/?by_location_id=6422",
-      "date_last_updated": "2026-11-24",
+      "date_last_updated": "2026-12-24",
       "machines": [
         {
           "name": "Attack From Mars (Remake LE)",
@@ -682,13 +682,6 @@
           "scores": []
         },
         {
-          "name": "Rush (LE)",
-          "manufacturer": "Stern",
-          "year": 2022,
-          "opdb_id": "G2Lkd-M0ope-A97xV",
-          "scores": []
-        },
-        {
           "name": "Shrek",
           "manufacturer": "Stern",
           "year": 2008,
@@ -714,6 +707,13 @@
           "manufacturer": "Stern",
           "year": 2024,
           "opdb_id": "G7ZEz-MyN3K-ARl3o",
+          "scores": []
+        },
+        {
+          "name": "White Water",
+          "manufacturer": "Williams",
+          "year": 1993,
+          "opdb_id": "GRQKz-MyNXz",
           "scores": []
         }
       ]
@@ -899,5 +899,5 @@
       ]
     }
   ],
-  "synced_at": "2026-12-21T05:41:54.347Z"
+  "synced_at": "2026-12-25T06:01:25.643Z"
 }
